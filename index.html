@@ -1,19 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homepage</title>
-    <link rel="stylesheet" href="screen.css">
-  </head>
-  <body>
-    <h1>Home</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="about.html">About</a></li>
-      </ul>
-    </nav>
-    <script src="index.js"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homepage</title>
+  <link rel="stylesheet" href="screen.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="p-8 text-blue-900">
+
+  <!-- Header Section -->
+  <div class="flex flex-row items-center justify-between">
+    <div class="flex items-center gap-4">
+      <img src="p1.JPG" alt="#" class="rounded-full w-16 h-16">
+      <div>
+        <h1 class="text-3xl font-bold">Daeshawn Bullock</h1>
+        <p class="text-lg italic">UX Strategist</p>
+      </div>
+    </div>
+
+    <button class="bg-blue-900 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg">Contact Me</button>
+  </div>
+
+  <!-- Main Content -->
+  <div class="mt-8 gap-4">
+    <h2 class="text-2xl font-semibold mb-4">About Me</h2>
+    <p class="text-lg mb-6">I am a UX Strategist with a passion for creating intuitive and engaging user experiences.
+    </p>
+
+    <h2 class="text-2xl font-semibold mb-4">Skills</h2>
+    <div class="flex flex-wrap gap-4 mb-6">
+      <button class="bg-orange-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg">Figma</button>
+      <button class="bg-orange-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg">Affinity Mapping</button>
+      <button class="bg-orange-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg">User Personas</button>
+      <button class="bg-orange-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg">Journey Mapping</button>
+      <button class="bg-orange-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg">User Research</button>
+    </div>
+
+    <h2 class="text-2xl font-semibold mb-4">Case Studies</h2>
+    <div class="flex gap-4">
+      <div class="flex flex-col items-center italic">
+      <img src="uva1.webp" alt="Case Study 1" class="w-350 mb-4 rounded-lg">
+      <p class="text-lg">Case Study 1: UX Design for Social Media Platform</p>
+      </div>
+
+      <div class="flex flex-col items-center italic">
+      <img src="l1.jpg" alt="Case Study 2" class="w-350 mb-4 rounded-lg">
+      <p class="text-lg">Case Study 2: UX Design for Social Media Platform</p>
+      </div>
+    </div>
+
+
+  </div>
+  <script src="index.js"></script>
+</body>
+
 </html>
